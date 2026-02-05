@@ -18,7 +18,7 @@ Open your terminal, switch to your project folder (`cd <FOLDER>`) and run `claud
 
 ```
 I'd like to build a SaaS for [describe your idea].
-Please use https://github.com/SanjoSolutions/next-js-supabase-saas-starter as a starter.
+Please use the project in this folder as a starter.
 Clone the repository.
 ```
 
